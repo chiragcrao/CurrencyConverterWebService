@@ -1,0 +1,6 @@
+@CurrencyConverterWebService_HostAddress = http://localhost:5023
+
+GET {{CurrencyConverterWebService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
